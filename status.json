@@ -1,11 +1,11 @@
 {
-"generated_at": "2026-11-29 14:18:08 UTC",
+"generated_at": "2026-11-29 14:33:33 UTC",
 "host": {
 "cpu_pct": 0.7,
 "gpu_pct": 1,
 "free_gb": 221.5,
-"uptime": "up 2 days,  3:56, 22 users, load averages: 1.11 0.93 0.86",
-"load": "{ 1.11 0.93 0.86 }"
+"uptime": "up 2 days,  4:11, 22 users, load averages: 0.88 0.95 0.88",
+"load": "{ 0.88 0.95 0.88 }"
 },
 "instances": [
 {
@@ -2371,6 +2371,13 @@
 },
 "generated": [
 {
+"ts": "2026-11-29T14:29",
+"name": null,
+"status": "rejected",
+"rationale": "The payer is rate-anchored allocators and ETF holders. They reprice gold to real-yield moves with a lag, so 5-day and 20-day gold returns carry a residual against a trailing yield beta.\nRATIONALE: The signal is a demeaned, two-sided residual (gold return minus beta times the yiel",
+"note": "ast: import not allowed: from goldlab.external"
+},
+{
 "ts": "2026-11-29T13:58",
 "name": "slow_drift_residual",
 "status": "rejected",
@@ -2446,27 +2453,9 @@
 "status": "accepted",
 "rationale": "Proxy only, not the real-yield residual: gold's n-day return minus the return implied by its own rolling lagged-return beta, z-scored against the residual's trailing mean and std. That makes it two-sided and demeaned, and one `sign` covers catch-up and overshoot-reversal.\nRATIONA",
 "note": "{\"name\": \"ar_residual_reprice\", \"grid\": 32, \"sec_per_param\": 0.0, \"active_frac\": 0.0050375}"
-},
-{
-"ts": "2026-11-29T08:21",
-"name": "trend_line_residual",
-"status": "rejected",
-"rationale": "`goldlab.external` can't be imported. `ALLOWED_MODULES` at `goldlab/evolve.py:46` rejects it, which is why the earlier real-yield attempts failed. This module is a price-only proxy for the residual idea. It is not the real-yield residual.\nRATIONALE: The payer is the allocator or ",
-"note": "sandbox: AssertionError: signal is identically zero"
 }
 ],
 "history": [
-{
-"t": 1795789851.058164,
-"total": 31310831,
-"per_min": 0.0,
-"cpu": 4.3,
-"gpu": 1,
-"free_gb": 215.9,
-"dsr_bar": 6.4,
-"best_pm_1h": null,
-"distinct": 27822806
-},
 {
 "t": 1795790775.8115149,
 "total": 31310831,
@@ -4504,6 +4493,17 @@
 },
 {
 "t": 1795961888.123988,
+"total": 31310831,
+"per_min": 0.0,
+"cpu": 0.7,
+"gpu": 1,
+"free_gb": 221.5,
+"dsr_bar": 6.4,
+"best_pm_1h": null,
+"distinct": 27822806
+},
+{
+"t": 1795962813.253087,
 "total": 31310831,
 "per_min": 0.0,
 "cpu": 0.7,
