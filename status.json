@@ -1,11 +1,11 @@
 {
-"generated_at": "2026-11-29 14:48:57 UTC",
+"generated_at": "2026-11-29 15:04:22 UTC",
 "host": {
-"cpu_pct": 1.5,
+"cpu_pct": 2.4,
 "gpu_pct": 1,
-"free_gb": 221.5,
-"uptime": "up 2 days,  4:27, 22 users, load averages: 0.88 0.85 0.87",
-"load": "{ 0.88 0.85 0.87 }"
+"free_gb": 221.1,
+"uptime": "up 2 days,  4:42, 22 users, load averages: 0.76 0.81 0.82",
+"load": "{ 0.76 0.81 0.82 }"
 },
 "instances": [
 {
@@ -2371,6 +2371,13 @@
 },
 "generated": [
 {
+"ts": "2026-11-29T14:59",
+"name": "drift_breadth_residual",
+"status": "accepted",
+"rationale": "goldlab.external is NOT in evolve.ALLOWED_MODULES (evolve.py:46), so yield data is unreachable; no external import used.\n# RATIONALE: Payer = slow allocators/ETF holders who chase headline L-day drift but react to the *breadth* of up-moves; a drift driven by few jumps\n#   (drift ",
+"note": "{\"name\": \"drift_breadth_residual\", \"grid\": 128, \"sec_per_param\": 0.0, \"active_frac\": 0.644}"
+},
+{
 "ts": "2026-11-29T14:29",
 "name": null,
 "status": "rejected",
@@ -2446,27 +2453,9 @@
 "status": "rejected",
 "rationale": "Blocked, so this is a proxy and not the real-yield residual. `goldlab/evolve.py:46` leaves `goldlab.external` out of `ALLOWED_MODULES`, and my earlier attempt was rejected for that import. The contract text says the import is allowed, but the AST check rejects it. I did not edit ",
 "note": "sandbox: AssertionError: signal is identically zero"
-},
-{
-"ts": "2026-11-29T08:52",
-"name": "ar_residual_reprice",
-"status": "accepted",
-"rationale": "Proxy only, not the real-yield residual: gold's n-day return minus the return implied by its own rolling lagged-return beta, z-scored against the residual's trailing mean and std. That makes it two-sided and demeaned, and one `sign` covers catch-up and overshoot-reversal.\nRATIONA",
-"note": "{\"name\": \"ar_residual_reprice\", \"grid\": 32, \"sec_per_param\": 0.0, \"active_frac\": 0.0050375}"
 }
 ],
 "history": [
-{
-"t": 1795791699.869975,
-"total": 31310831,
-"per_min": 0.0,
-"cpu": 4.5,
-"gpu": 1,
-"free_gb": 216.4,
-"dsr_bar": 6.4,
-"best_pm_1h": null,
-"distinct": 27822806
-},
 {
 "t": 1795792623.865226,
 "total": 31310831,
@@ -4509,6 +4498,17 @@
 "cpu": 1.5,
 "gpu": 1,
 "free_gb": 221.5,
+"dsr_bar": 6.4,
+"best_pm_1h": null,
+"distinct": 27822806
+},
+{
+"t": 1795964662.687243,
+"total": 31310831,
+"per_min": 0.0,
+"cpu": 2.4,
+"gpu": 1,
+"free_gb": 221.1,
 "dsr_bar": 6.4,
 "best_pm_1h": null,
 "distinct": 27822806
