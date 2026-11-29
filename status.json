@@ -1,11 +1,11 @@
 {
-"generated_at": "2026-11-29 19:26:30 UTC",
+"generated_at": "2026-11-29 19:41:54 UTC",
 "host": {
-"cpu_pct": 2.4,
-"gpu_pct": 17,
-"free_gb": 219.7,
-"uptime": "up 2 days,  9:04, 22 users, load averages: 0.95 1.49 2.21",
-"load": "{ 0.95 1.49 2.21 }"
+"cpu_pct": 3.7,
+"gpu_pct": 13,
+"free_gb": 219.9,
+"uptime": "up 2 days,  9:20, 22 users, load averages: 0.95 1.17 1.52",
+"load": "{ 0.95 1.17 1.52 }"
 },
 "instances": [
 {
@@ -2371,6 +2371,13 @@
 },
 "generated": [
 {
+"ts": "2026-11-29T19:35",
+"name": "beta_residual_reprice",
+"status": "rejected",
+"rationale": "I couldn't build the real-yield residual. The validator whitelist (`goldlab/evolve.py:46`) doesn't include `goldlab.external`, and no allowed module re-exports `get`. That is why three earlier replies were rejected with \"import not allowed\".\nRATIONALE: Instead this is a gold-only",
+"note": "sandbox: AssertionError: signal is identically zero"
+},
+{
 "ts": "2026-11-29T19:04",
 "name": "slow_residual_reprice",
 "status": "rejected",
@@ -2446,27 +2453,9 @@
 "status": "rejected",
 "rationale": "Payer = rate-anchored allocators and ETF holders who reprice gold on their own slow schedule; the\n# real-yield feed is unreachable (goldlab/evolve.py:46 ALLOWED_MODULES omits goldlab.external), so the anchor is gold's own slow drift rate.\n# The signal is the d-day move minus the ",
 "note": "sandbox: AssertionError: signal is identically zero"
-},
-{
-"ts": "2026-11-29T13:27",
-"name": null,
-"status": "rejected",
-"rationale": "Payer = rate-anchored allocators and ETF holders who reprice gold to real-yield moves with a lag.\n# Signal = gold's h-day return minus its trailing regression fit on the h-day DFII10 change, with an intercept so drift is removed.\n# Two-sided and symmetric; one sign param covers c",
-"note": "ast: import not allowed: from goldlab.external"
 }
 ],
 "history": [
-{
-"t": 1795808336.610006,
-"total": 31310831,
-"per_min": 0.0,
-"cpu": 3.4,
-"gpu": 1,
-"free_gb": 216.1,
-"dsr_bar": 6.4,
-"best_pm_1h": null,
-"distinct": 27822806
-},
 {
 "t": 1795809260.687299,
 "total": 31310831,
@@ -4509,6 +4498,17 @@
 "cpu": 2.4,
 "gpu": 17,
 "free_gb": 219.7,
+"dsr_bar": 6.4,
+"best_pm_1h": null,
+"distinct": 27822806
+},
+{
+"t": 1795981314.701459,
+"total": 31310831,
+"per_min": 0.0,
+"cpu": 3.7,
+"gpu": 13,
+"free_gb": 219.9,
 "dsr_bar": 6.4,
 "best_pm_1h": null,
 "distinct": 27822806
