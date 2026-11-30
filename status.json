@@ -1,11 +1,11 @@
 {
-"generated_at": "2026-11-30 04:41:13 UTC",
+"generated_at": "2026-11-30 04:56:37 UTC",
 "host": {
-"cpu_pct": 2.2,
+"cpu_pct": 1.7,
 "gpu_pct": 1,
 "free_gb": 220.1,
-"uptime": "up 2 days, 18:19, 22 users, load averages: 0.73 0.76 0.82",
-"load": "{ 0.73 0.76 0.82 }"
+"uptime": "up 2 days, 18:34, 22 users, load averages: 0.88 0.87 0.84",
+"load": "{ 0.88 0.87 0.84 }"
 },
 "instances": [
 {
@@ -2371,6 +2371,13 @@
 },
 "generated": [
 {
+"ts": "2026-11-30T04:46",
+"name": "lagged_drift_residual",
+"status": "rejected",
+"rationale": "The payer is slow allocators and ETF holders who reprice gold to its own trailing drift with a lag. They overshoot or underreact after d-day moves, and the next days settle the gap.\nRATIONALE: `evolve.py:46` allows only numpy, math and the strategies, data, features and families_",
+"note": "sandbox: AssertionError: signal is identically zero"
+},
+{
 "ts": "2026-11-30T04:15",
 "name": "demeaned_horizon_overshoot",
 "status": "accepted",
@@ -2446,27 +2453,9 @@
 "status": "rejected",
 "rationale": "The payer is rate-anchored allocators and ETF holders, who reprice gold to real-yield moves with a lag. The signal is gold's d-day return minus its rolling-beta yield-implied return, demeaned over a trailing time window. It is two-sided with no drift, and `sign` selects catch-up ",
 "note": "ast: name not allowed: getattr"
-},
-{
-"ts": "2026-11-29T22:38",
-"name": null,
-"status": "rejected",
-"rationale": "The payer is rate-anchored allocators and ETF holders, who reprice gold to real-yield moves with a lag. When gold's 5-day or 20-day move differs from what the DFII10 change implies, the lagging side is the one that pays.\nRATIONALE: The signal is a vol-standardised residual (gold ",
-"note": "ast: import not allowed: from goldlab.external"
 }
 ],
 "history": [
-{
-"t": 1795841612.488868,
-"total": 31310831,
-"per_min": 0.0,
-"cpu": 2.3,
-"gpu": 1,
-"free_gb": 214.0,
-"dsr_bar": 6.4,
-"best_pm_1h": null,
-"distinct": 27822806
-},
 {
 "t": 1795842536.846334,
 "total": 31310831,
@@ -4507,6 +4496,17 @@
 "total": 31310831,
 "per_min": 0.0,
 "cpu": 2.2,
+"gpu": 1,
+"free_gb": 220.1,
+"dsr_bar": 6.4,
+"best_pm_1h": null,
+"distinct": 27822806
+},
+{
+"t": 1796014597.7510972,
+"total": 31310831,
+"per_min": 0.0,
+"cpu": 1.7,
 "gpu": 1,
 "free_gb": 220.1,
 "dsr_bar": 6.4,
