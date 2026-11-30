@@ -1,11 +1,11 @@
 {
-"generated_at": "2026-11-30 05:42:51 UTC",
+"generated_at": "2026-11-30 05:58:15 UTC",
 "host": {
-"cpu_pct": 2.2,
+"cpu_pct": 1.4,
 "gpu_pct": 1,
 "free_gb": 220.1,
-"uptime": "up 2 days, 19:21, 22 users, load averages: 0.90 0.88 0.89",
-"load": "{ 0.90 0.88 0.89 }"
+"uptime": "up 2 days, 19:36, 22 users, load averages: 0.81 0.80 0.83",
+"load": "{ 0.81 0.80 0.83 }"
 },
 "instances": [
 {
@@ -2371,6 +2371,13 @@
 },
 "generated": [
 {
+"ts": "2026-11-30T05:47",
+"name": null,
+"status": "rejected",
+"rationale": "The payer is rate-anchored allocators and ETF holders. They reprice gold to real-yield moves with a lag, so the gap between gold's move and its rate-implied move closes later.\nRATIONALE: The signal is daily and two-sided. A trailing regression of gold's d-day return on the DFII10",
+"note": "ast: import not allowed: from goldlab.external"
+},
+{
 "ts": "2026-11-30T05:17",
 "name": null,
 "status": "rejected",
@@ -2446,27 +2453,9 @@
 "status": "accepted",
 "rationale": "Payer = slow allocators and ETF holders who reprice gold with a lag to news already in the move (sign +1 catch-up),\n# RATIONALE: or who overshoot it and get refunded (sign -1). Signal is the n-bar return minus its own rolling mean (drift removed), in sigma units.\n# RATIONALE: gol",
 "note": "{\"name\": \"demeaned_residual_reprice\", \"grid\": 96, \"sec_per_param\": 0.0, \"active_frac\": 0.6511625}"
-},
-{
-"ts": "2026-11-29T23:40",
-"name": "lagged_regression_residual",
-"status": "rejected",
-"rationale": "`goldlab.external` is outside `ALLOWED_MODULES` (`goldlab/evolve.py:46`), so a real-yield residual can't be built here. That import caused my earlier rejections, and I did not use it.\nRATIONALE: As a price-only stand-in, the module regresses gold's 1-day move on its prior L-day m",
-"note": "sandbox: AssertionError: signal is identically zero"
 }
 ],
 "history": [
-{
-"t": 1795845310.014653,
-"total": 31310831,
-"per_min": 0.0,
-"cpu": 3.6,
-"gpu": 1,
-"free_gb": 213.7,
-"dsr_bar": 6.4,
-"best_pm_1h": null,
-"distinct": 27822806
-},
 {
 "t": 1795846233.915675,
 "total": 31310831,
@@ -4507,6 +4496,17 @@
 "total": 31310831,
 "per_min": 0.0,
 "cpu": 2.2,
+"gpu": 1,
+"free_gb": 220.1,
+"dsr_bar": 6.4,
+"best_pm_1h": null,
+"distinct": 27822806
+},
+{
+"t": 1796018295.78778,
+"total": 31310831,
+"per_min": 0.0,
+"cpu": 1.4,
 "gpu": 1,
 "free_gb": 220.1,
 "dsr_bar": 6.4,
