@@ -1,11 +1,11 @@
 {
-"generated_at": "2026-11-30 00:03:51 UTC",
+"generated_at": "2026-11-30 00:19:15 UTC",
 "host": {
-"cpu_pct": 3.5,
+"cpu_pct": 3.6,
 "gpu_pct": 1,
 "free_gb": 220.2,
-"uptime": "up 2 days, 13:42, 22 users, load averages: 0.82 1.07 1.67",
-"load": "{ 0.82 1.07 1.67 }"
+"uptime": "up 2 days, 13:57, 22 users, load averages: 0.80 0.87 1.14",
+"load": "{ 0.80 0.87 1.14 }"
 },
 "instances": [
 {
@@ -2371,6 +2371,13 @@
 },
 "generated": [
 {
+"ts": "2026-11-30T00:10",
+"name": "demeaned_residual_reprice",
+"status": "accepted",
+"rationale": "Payer = slow allocators and ETF holders who reprice gold with a lag to news already in the move (sign +1 catch-up),\n# RATIONALE: or who overshoot it and get refunded (sign -1). Signal is the n-bar return minus its own rolling mean (drift removed), in sigma units.\n# RATIONALE: gol",
+"note": "{\"name\": \"demeaned_residual_reprice\", \"grid\": 96, \"sec_per_param\": 0.0, \"active_frac\": 0.6511625}"
+},
+{
 "ts": "2026-11-29T23:40",
 "name": "lagged_regression_residual",
 "status": "rejected",
@@ -2446,27 +2453,9 @@
 "status": "rejected",
 "rationale": "Payer = ETF holders and rate-anchored allocators who reprice gold with a lag, so they are the slow side of a multi-day move (sign=+1 follows the catch-up, sign=-1 fades the overshoot).\n# RATIONALE: goldlab.external is rejected by ALLOWED_MODULES (evolve.py:46), so the real-yield ",
 "note": "sandbox: AssertionError: signal is identically zero"
-},
-{
-"ts": "2026-11-29T18:03",
-"name": "slow_anchor_displacement",
-"status": "accepted",
-"rationale": "The payer is slow allocators and ETF holders who reprice gold late to its own multi-day moves. They anchor on the slow trend, so a move that departs from it gets chased or faded after a lag.\nTwo caveats: `from goldlab.external` was rejected by the AST check in three of my earlier",
-"note": "{\"name\": \"slow_anchor_displacement\", \"grid\": 144, \"sec_per_param\": 0.0, \"active_frac\": 0.2055}"
 }
 ],
 "history": [
-{
-"t": 1795824972.795506,
-"total": 31310831,
-"per_min": 0.0,
-"cpu": 3.6,
-"gpu": 1,
-"free_gb": 214.1,
-"dsr_bar": 6.4,
-"best_pm_1h": null,
-"distinct": 27822806
-},
 {
 "t": 1795825896.806489,
 "total": 31310831,
@@ -4507,6 +4496,17 @@
 "total": 31310831,
 "per_min": 0.0,
 "cpu": 3.5,
+"gpu": 1,
+"free_gb": 220.2,
+"dsr_bar": 6.4,
+"best_pm_1h": null,
+"distinct": 27822806
+},
+{
+"t": 1795997955.753029,
+"total": 31310831,
+"per_min": 0.0,
+"cpu": 3.6,
 "gpu": 1,
 "free_gb": 220.2,
 "dsr_bar": 6.4,
